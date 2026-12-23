@@ -1,8 +1,7 @@
 # Fraud Model Drift Monitor
 
 A fraud-detection model is trained once, but fraudsters keep changing tactics. This project shows **how a model silently decays over time** and builds a **label-free drift alarm** that triggers retraining.
-
-![PR-AUC over time](results/pr_auc_over_time.png)
+![PR-AUC over time](pr_auc_over_time.png)
 
 ## What it does
 
